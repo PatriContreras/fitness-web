@@ -219,3 +219,13 @@ em { color: var(--blue); font-style: normal; }
 .menu-toggle {
   border-radius: var(--radius-sm);
 }
+
+
+/* Keep the pricing headline on one line on narrow screens */
+@media (max-width: 640px) {
+  .pricing-heading h2 {
+    white-space: nowrap;
+    font-size: clamp(30px, 8.5vw, 65px);
+    letter-spacing: -.075em;
+  }
+}
