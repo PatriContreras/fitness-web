@@ -272,3 +272,11 @@ em { color: var(--blue); font-style: normal; }
   .about-heading h2 { font-size: clamp(42px, 11vw, 65px); }
   .about-copy p { font-size: 12px; }
 }
+
+
+/* Recommended plan label */
+.plan-top .recommended {
+  background: #ffffff;
+  color: var(--blue);
+  border: 1px solid rgba(255,255,255,.7);
+}
