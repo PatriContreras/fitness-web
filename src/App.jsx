@@ -93,7 +93,7 @@ function App() {
       </section>
 
       <section className="services section-pad" id="servicios">
-        <div className="section-kicker"><span>02</span> / CÓMO PUEDO AYUDARTE</div>
+        <div className="section-kicker"><span>03</span> / CÓMO PUEDO AYUDARTE</div>
         <div className="services-heading">
           <h2>TODO CONECTA.<br /><em>TU PLAN TAMBIÉN.</em></h2>
           <p>Tres pilares. Un objetivo: que avances de forma inteligente y sostenible.</p>
@@ -114,7 +114,7 @@ function App() {
       </section>
 
       <section className="method section-pad">
-        <div className="section-kicker"><span>03</span> / EL PROCESO</div>
+        <div className="section-kicker"><span>04</span> / EL PROCESO</div>
         <div className="method-top">
           <h2>MENOS IMPROVISAR.<br /><em>MÁS EVOLUCIONAR.</em></h2>
           <p>Un proceso claro, adaptado a ti y pensado para que cada paso cuente.</p>
@@ -128,7 +128,7 @@ function App() {
       </section>
 
       <section className="pricing section-pad" id="planes">
-        <div className="section-kicker"><span>04</span> / ELIGE TU COMPROMISO</div>
+        <div className="section-kicker"><span>05</span> / ELIGE TU COMPROMISO</div>
         <div className="pricing-heading">
           <h2>INVIERTE EN <em>TI.</em></h2>
           <p>Todos los planes incluyen entrenamiento personalizado, nutrición y seguimiento semanal.</p>
