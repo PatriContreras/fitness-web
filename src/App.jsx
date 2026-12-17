@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const INSTAGRAM_URL = 'https://www.instagram.com/'
+const INSTAGRAM_URL = 'https://www.instagram.com/aprea90?gwpx=M2IyaDYya21pMGM0'
 
 const plans = [
   { name: 'MENSUAL', duration: '1 mes', price: '80', detail: 'Para empezar a construir el hábito.', featured: false },
@@ -59,7 +59,7 @@ function App() {
       </section>
 
       <div className="ticker" aria-label="Entrena con intención">
-        <div className="ticker-track"><span>MOVE WITH PURPOSE ✳ TRAIN WITH INTENT ✳ BUILD YOURSELF ✳ </span><span>MOVE WITH PURPOSE ✳ TRAIN WITH INTENT ✳ BUILD YOURSELF ✳ </span></div>
+        <div className="ticker-track"><span>MOVE WITH PURPOSE • TRAIN WITH INTENT • BUILD YOURSELF • </span><span>MOVE WITH PURPOSE • TRAIN WITH INTENT • BUILD YOURSELF • </span></div>
       </div>
 
       <section className="intro section-pad" id="filosofia">
@@ -87,7 +87,6 @@ function App() {
               <span className="service-number">{service.number}</span>
               <h3>{service.title}</h3>
               <p>{service.text}</p>
-              <span className="service-plus">+</span>
             </article>
           ))}
         </div>
@@ -114,7 +113,7 @@ function App() {
       <section className="pricing section-pad" id="planes">
         <div className="section-kicker"><span>04</span> / ELIGE TU COMPROMISO</div>
         <div className="pricing-heading">
-          <h2>INVIERTE EN<br /><em>TI.</em></h2>
+          <h2>INVIERTE EN <em>TI.</em></h2>
           <p>Todos los planes incluyen entrenamiento personalizado, nutrición y seguimiento semanal.</p>
         </div>
         <div className="plans">
