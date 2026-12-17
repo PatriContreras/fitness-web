@@ -34,7 +34,7 @@ function App() {
           <span /><span />
         </button>
         <nav className={menuOpen ? 'nav nav-open' : 'nav'} aria-label="Navegación principal">
-          <a href="#filosofia" onClick={closeMenu}>FILOSOFÍA</a>
+          <a href="#servicios" onClick={closeMenu}>QUÉ HAGO</a>
           <a href="#quien-soy" onClick={closeMenu}>QUIÉN SOY</a>
           <a href="#servicios" onClick={closeMenu}>QUÉ HAGO</a>
           <a href="#planes" onClick={closeMenu}>PLANES</a>
@@ -61,38 +61,8 @@ function App() {
         <div className="ticker-track"><span>MOVE WITH PURPOSE • TRAIN WITH INTENT • BUILD YOURSELF • </span><span>MOVE WITH PURPOSE • TRAIN WITH INTENT • BUILD YOURSELF • </span></div>
       </div>
 
-      <section className="intro section-pad" id="filosofia">
-        <div className="section-kicker"><span>01</span> / LA FILOSOFÍA</div>
-        <div className="intro-content">
-          <h2>EL CAMBIO NO ES<br />EL DESTINO.<br /><em>ES EL CAMINO.</em></h2>
-          <div className="intro-text">
-            <p className="large-copy">No necesitas hacerlo perfecto. Necesitas un plan que tenga sentido para ti y alguien que te acompañe en el proceso.</p>
-            <p>Mi enfoque combina entrenamiento, nutrición y seguimiento para ayudarte a conseguir resultados que puedas mantener. Porque cada persona parte de un punto diferente. Y tu plan también debería hacerlo.</p>
-            <a className="text-link" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">CONOCE MI ENFOQUE <Arrow diagonal /></a>
-          </div>
-        </div>
-        <div className="intro-mark">DA<span>.</span></div>
-      </section>
-
-
-      <section className="about section-pad" id="quien-soy">
-        <div className="section-kicker"><span>02</span> / QUIÉN SOY</div>
-        <div className="about-content">
-          <div className="about-heading">
-            <h2>QUIÉN ES<br /><em>DAVID APREA.</em></h2>
-            <p className="about-lead">Soy entrenador personal especializado en recomposición corporal y ganancia de masa muscular.</p>
-          </div>
-          <div className="about-copy">
-            <p>A lo largo de los años he trabajado con personas de distintas edades, niveles y objetivos, acompañándolas a mejorar su condición física, ganar fuerza y construir hábitos que puedan mantener. También conozco de primera mano el esfuerzo, la constancia y el aprendizaje que hay detrás de ese proceso.</p>
-            <p>Para mí, ser entrenador va mucho más allá de preparar rutinas. Quiero inspirarte, apoyarte y ayudarte a encontrar una forma de entrenar y alimentarte que encaje de verdad con tu vida. Creo en el equilibrio, en la constancia y en el progreso real; no en los milagros ni en las soluciones rápidas.</p>
-            <p>Mi objetivo no es que dependas de mí para siempre. Quiero darte las herramientas y los conocimientos para que, con el tiempo, sepas entrenar, comer y cuidar de ti por tu cuenta, manteniendo ese estilo de vida de forma autónoma.</p>
-            <a className="text-link" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">HABLEMOS DE TUS OBJETIVOS <Arrow diagonal /></a>
-          </div>
-        </div>
-      </section>
-
       <section className="services section-pad" id="servicios">
-        <div className="section-kicker"><span>03</span> / CÓMO PUEDO AYUDARTE</div>
+        <div className="section-kicker"><span>01</span> / CÓMO PUEDO AYUDARTE</div>
         <div className="services-heading">
           <h2>HACEMOS QUE EL<br /><em>PLAN SE ADAPTE A TI.</em></h2>
           <p>Tres pilares. Un objetivo: que avances de forma inteligente y sostenible.</p>
@@ -112,8 +82,24 @@ function App() {
         </div>
       </section>
 
+      <section className="about section-pad" id="quien-soy">
+        <div className="section-kicker"><span>02</span> / QUIÉN SOY</div>
+        <div className="about-content">
+          <div className="about-heading">
+            <h2>QUIÉN ES<br /><em>DAVID APREA.</em></h2>
+            <p className="about-lead">Soy entrenador personal especializado en recomposición corporal y ganancia de masa muscular.</p>
+          </div>
+          <div className="about-copy">
+            <p>A lo largo de los años he trabajado con personas de distintas edades, niveles y objetivos, acompañándolas a mejorar su condición física, ganar fuerza y construir hábitos que puedan mantener. También conozco de primera mano el esfuerzo, la constancia y el aprendizaje que hay detrás de ese proceso.</p>
+            <p>Para mí, ser entrenador va mucho más allá de preparar rutinas. Quiero inspirarte, apoyarte y ayudarte a encontrar una forma de entrenar y alimentarte que encaje de verdad con tu vida. Creo en el equilibrio, en la constancia y en el progreso real; no en los milagros ni en las soluciones rápidas.</p>
+            <p>Mi objetivo no es que dependas de mí para siempre. Quiero darte las herramientas y los conocimientos para que, con el tiempo, sepas entrenar, comer y cuidar de ti por tu cuenta, manteniendo ese estilo de vida de forma autónoma.</p>
+            <a className="text-link" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">HABLEMOS DE TUS OBJETIVOS <Arrow diagonal /></a>
+          </div>
+        </div>
+      </section>
+
       <section className="method section-pad">
-        <div className="section-kicker"><span>04</span> / EL PROCESO</div>
+        <div className="section-kicker"><span>03</span> / EL PROCESO</div>
         <div className="method-top">
           <h2>¿CÓMO VAMOS A<br /><em>CONSEGUIRLO?</em></h2>
           <p>Un proceso claro, adaptado a ti y pensado para que cada paso cuente.</p>
@@ -127,7 +113,7 @@ function App() {
       </section>
 
       <section className="pricing section-pad" id="planes">
-        <div className="section-kicker"><span>05</span> / ELIGE TU COMPROMISO</div>
+        <div className="section-kicker"><span>04</span> / ELIGE TU COMPROMISO</div>
         <div className="pricing-heading">
           <h2>INVIERTE EN <em>TI.</em></h2>
           <p>Todos los planes incluyen entrenamiento personalizado, nutrición y seguimiento semanal.</p>
