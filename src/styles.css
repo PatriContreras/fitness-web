@@ -192,3 +192,30 @@ em { color: var(--blue); font-style: normal; }
 .plan-featured .plan-price small { color: rgba(255,255,255,.82); }
 .plan-featured .plan-includes { border-color: rgba(255,255,255,.35); }
 .plan-featured .button-dark { background: #ffffff; color: var(--blue); }
+
+
+/* Softer, friendlier corners across the site */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+}
+.button,
+.nav-cta,
+.plan-top small {
+  border-radius: var(--radius-sm);
+}
+.hero-visual,
+.services-image,
+.final-cta-image {
+  border-radius: var(--radius-lg);
+}
+.plan {
+  border-radius: var(--radius-md);
+}
+.service-row {
+  border-radius: var(--radius-sm);
+}
+.menu-toggle {
+  border-radius: var(--radius-sm);
+}
