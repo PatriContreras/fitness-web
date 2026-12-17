@@ -45,7 +45,7 @@ function App() {
       <section className="hero" id="inicio">
         <div className="hero-copy">
           <p className="eyebrow"><span className="eyebrow-line" /> ENTRENAMIENTO PERSONAL ONLINE</p>
-          <h1>NO SE TRATA<br />SOLO DE <em>ENTRENAR.</em><br />SE TRATA DE<br /><span className="outline-text">TRANSFORMARTE.</span></h1>
+          <h1>TÚ Y YO SOMOS<br />UN EQUIPO.<br /><em>Y VAMOS A CONSEGUIR</em><br /><span className="outline-text">TU MEJOR VERSIÓN.</span></h1>
           <div className="hero-bottom">
             <p>Entrenamiento y nutrición personalizados para construir una versión más fuerte de ti. A tu ritmo. Con un plan. Con seguimiento.</p>
             <a className="button button-lime" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">EMPIEZA TU CAMBIO <Arrow diagonal /></a>
@@ -64,7 +64,7 @@ function App() {
       <section className="intro section-pad" id="filosofia">
         <div className="section-kicker"><span>01</span> / LA FILOSOFÍA</div>
         <div className="intro-content">
-          <h2>EL CAMBIO NO<br />ES UN DESTINO.<br /><em>ES TU FORMA</em><br />DE AVANZAR.</h2>
+          <h2>EL CAMBIO NO ES<br />EL DESTINO.<br /><em>ES EL CAMINO.</em></h2>
           <div className="intro-text">
             <p className="large-copy">No necesitas hacerlo perfecto. Necesitas un plan que tenga sentido para ti y alguien que te acompañe en el proceso.</p>
             <p>Mi enfoque combina entrenamiento, nutrición y seguimiento para ayudarte a conseguir resultados que puedas mantener. Porque cada persona parte de un punto diferente. Y tu plan también debería hacerlo.</p>
@@ -94,7 +94,7 @@ function App() {
       <section className="services section-pad" id="servicios">
         <div className="section-kicker"><span>03</span> / CÓMO PUEDO AYUDARTE</div>
         <div className="services-heading">
-          <h2>TODO CONECTA.<br /><em>TU PLAN TAMBIÉN.</em></h2>
+          <h2>HACEMOS QUE EL<br /><em>PLAN SE ADAPTE A TI.</em></h2>
           <p>Tres pilares. Un objetivo: que avances de forma inteligente y sostenible.</p>
         </div>
         <div className="service-list">
@@ -115,7 +115,7 @@ function App() {
       <section className="method section-pad">
         <div className="section-kicker"><span>04</span> / EL PROCESO</div>
         <div className="method-top">
-          <h2>MENOS IMPROVISAR.<br /><em>MÁS EVOLUCIONAR.</em></h2>
+          <h2>¿CÓMO VAMOS A<br /><em>CONSEGUIRLO?</em></h2>
           <p>Un proceso claro, adaptado a ti y pensado para que cada paso cuente.</p>
         </div>
         <div className="steps">
