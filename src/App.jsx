@@ -4,7 +4,7 @@ const INSTAGRAM_URL = 'https://www.instagram.com/aprea90?gwpx=M2IyaDYya21pMGM0'
 
 const plans = [
   { name: 'MENSUAL', duration: '1 mes', price: '80', detail: 'Para empezar a construir el hábito.', featured: false },
-  { name: 'TRIMESTRAL', duration: '3 meses', price: '220', detail: 'El tiempo para empezar a notar el cambio.', featured: true, saving: 'AHORRA 20 €' },
+  { name: 'TRIMESTRAL', duration: '3 meses', price: '220', detail: 'El tiempo para empezar a notar el cambio.', featured: true, recommended: true, saving: 'AHORRA 20 €' },
   { name: 'SEMESTRAL', duration: '6 meses', price: '420', detail: 'Compromiso, constancia y evolución.', featured: false, saving: 'AHORRA 60 €' },
 ]
 
@@ -53,7 +53,6 @@ function App() {
         </div>
         <div className="hero-visual">
           <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=85" alt="Espacio de entrenamiento con equipamiento deportivo" />
-          <div className="hero-index">01 / 04 <span>—</span> YOUR NEXT CHAPTER</div>
         </div>
         <div className="hero-vertical">DISCIPLINA · CONSTANCIA · EVOLUCIÓN</div>
       </section>
@@ -80,7 +79,7 @@ function App() {
         <div className="section-kicker"><span>02</span> / QUIÉN SOY</div>
         <div className="about-content">
           <div className="about-heading">
-            <h2>ENTRENAR PARA<br /><em>SER AUTÓNOMO.</em></h2>
+            <h2>QUIÉN ES<br /><em>DAVID APREA.</em></h2>
             <p className="about-lead">Soy entrenador personal especializado en recomposición corporal y ganancia de masa muscular.</p>
           </div>
           <div className="about-copy">
@@ -136,7 +135,7 @@ function App() {
         <div className="plans">
           {plans.map((plan) => (
             <article className={plan.featured ? 'plan plan-featured' : 'plan'} key={plan.name}>
-              <div className="plan-top"><span>{plan.name}</span>{plan.saving && <small>{plan.saving}</small>}</div>
+              <div className="plan-top"><span>{plan.name}</span>{plan.recommended && <small className="recommended">RECOMENDADO</small>}{plan.saving && <small>{plan.saving}</small>}</div>
               <div className="plan-price"><span>€</span>{plan.price}<small>/{plan.duration}</small></div>
               <p>{plan.detail}</p>
               <div className="plan-includes"><span>✓ Entrenamiento personalizado</span><span>✓ Plan de nutrición</span><span>✓ Seguimiento semanal</span></div>
