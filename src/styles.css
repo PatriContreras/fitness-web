@@ -186,3 +186,9 @@ em { color: var(--blue); font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Contrast refinements for the blue featured plan */
+.plan-featured > p,
+.plan-featured .plan-price small { color: rgba(255,255,255,.82); }
+.plan-featured .plan-includes { border-color: rgba(255,255,255,.35); }
+.plan-featured .button-dark { background: #ffffff; color: var(--blue); }
