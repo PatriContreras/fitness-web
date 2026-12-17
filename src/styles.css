@@ -229,3 +229,46 @@ em { color: var(--blue); font-style: normal; }
     letter-spacing: -.075em;
   }
 }
+
+
+/* Trainer introduction */
+.about {
+  background: #ffffff;
+  color: var(--paper);
+}
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr .9fr;
+  gap: 9%;
+  align-items: start;
+  margin-top: 72px;
+}
+.about-heading h2 {
+  font: 700 clamp(42px, 5.6vw, 76px)/.98 var(--display);
+  letter-spacing: -.065em;
+  margin: 0 0 30px;
+}
+.about-heading h2 em { color: var(--blue); }
+.about-lead {
+  max-width: 390px;
+  color: var(--paper);
+  font: 500 clamp(18px, 2vw, 24px)/1.4 var(--display);
+  letter-spacing: -.6px;
+}
+.about-copy { max-width: 510px; }
+.about-copy p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.95;
+  margin: 0 0 22px;
+}
+.about-copy .text-link { margin-top: 8px; }
+@media (max-width: 640px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 52px;
+  }
+  .about-heading h2 { font-size: clamp(42px, 11vw, 65px); }
+  .about-copy p { font-size: 12px; }
+}
