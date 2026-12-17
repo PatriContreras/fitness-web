@@ -35,6 +35,7 @@ function App() {
         </button>
         <nav className={menuOpen ? 'nav nav-open' : 'nav'} aria-label="Navegación principal">
           <a href="#filosofia" onClick={closeMenu}>FILOSOFÍA</a>
+          <a href="#quien-soy" onClick={closeMenu}>QUIÉN SOY</a>
           <a href="#servicios" onClick={closeMenu}>QUÉ HAGO</a>
           <a href="#planes" onClick={closeMenu}>PLANES</a>
           <a className="nav-cta" href={INSTAGRAM_URL} target="_blank" rel="noreferrer" onClick={closeMenu}>HABLEMOS <Arrow diagonal /></a>
@@ -52,7 +53,6 @@ function App() {
         </div>
         <div className="hero-visual">
           <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=85" alt="Espacio de entrenamiento con equipamiento deportivo" />
-          <div className="hero-stamp"><span>MOVE</span><span>WITH</span><strong>INTENT.</strong></div>
           <div className="hero-index">01 / 04 <span>—</span> YOUR NEXT CHAPTER</div>
         </div>
         <div className="hero-vertical">DISCIPLINA · CONSTANCIA · EVOLUCIÓN</div>
@@ -75,6 +75,23 @@ function App() {
         <div className="intro-mark">DA<span>.</span></div>
       </section>
 
+
+      <section className="about section-pad" id="quien-soy">
+        <div className="section-kicker"><span>02</span> / QUIÉN SOY</div>
+        <div className="about-content">
+          <div className="about-heading">
+            <h2>ENTRENAR PARA<br /><em>SER AUTÓNOMO.</em></h2>
+            <p className="about-lead">Soy entrenador personal especializado en recomposición corporal y ganancia de masa muscular.</p>
+          </div>
+          <div className="about-copy">
+            <p>A lo largo de los años he trabajado con personas de distintas edades, niveles y objetivos, acompañándolas a mejorar su condición física, ganar fuerza y construir hábitos que puedan mantener. También conozco de primera mano el esfuerzo, la constancia y el aprendizaje que hay detrás de ese proceso.</p>
+            <p>Para mí, ser entrenador va mucho más allá de preparar rutinas. Quiero inspirarte, apoyarte y ayudarte a encontrar una forma de entrenar y alimentarte que encaje de verdad con tu vida. Creo en el equilibrio, en la constancia y en el progreso real; no en los milagros ni en las soluciones rápidas.</p>
+            <p>Mi objetivo no es que dependas de mí para siempre. Quiero darte las herramientas y los conocimientos para que, con el tiempo, sepas entrenar, comer y cuidar de ti por tu cuenta, manteniendo ese estilo de vida de forma autónoma.</p>
+            <a className="text-link" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">HABLEMOS DE TUS OBJETIVOS <Arrow diagonal /></a>
+          </div>
+        </div>
+      </section>
+
       <section className="services section-pad" id="servicios">
         <div className="section-kicker"><span>02</span> / CÓMO PUEDO AYUDARTE</div>
         <div className="services-heading">
@@ -92,7 +109,7 @@ function App() {
         </div>
         <div className="services-image">
           <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=85" alt="Persona entrenando fuerza en el gimnasio" loading="lazy" />
-          <div className="image-caption"><span>NO HAY ATAJOS.</span><span>HAY PROCESO. ↗</span></div>
+          <div className="image-caption"><span>NO HAY ATAJOS.</span><span>HAY PROCESO.</span></div>
         </div>
       </section>
 
